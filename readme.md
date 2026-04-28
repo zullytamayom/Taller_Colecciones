@@ -19,7 +19,9 @@ Sistema de gestión de nómina simple.
 - **Funciones:** Asociar trabajadores con salarios, actualizar montos, mostrar la nómina y calcular el salario promedio.
 - **Uso de:** `HashMap` para vincular una clave (nombre) con un valor (salario).
 
-## 🛠️ Tecnologías
-- **Lenguaje:** Java 8
+
+
+
+
 - **Estructuras:** `java.util.ArrayList`, `java.util.HashSet`, `java.util.HashMap`.
 
